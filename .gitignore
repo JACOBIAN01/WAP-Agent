@@ -1,2 +1,4 @@
 node_modules/
 .env
+credentials.json
+credentials-2.json
