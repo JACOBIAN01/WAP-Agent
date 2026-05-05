@@ -6,7 +6,7 @@
 
 ## Overview
 
-**WAP-Agent** is a Node.js/TypeScript project that integrates AI language models (Claude via Anthropic SDK and GPT via OpenAI SDK) with WhatsApp workflows. It is structured around a suite of evaluation scripts and configurable prompt modules, enabling developers to test, compare, and iterate on AI agent responses in real WhatsApp contexts — including individual chats and group conversations.
+**WAP-Agent** is a Node.js/TypeScript project that integrates AI language models (Claude via Anthropic SDK and GPT via OpenAI SDK) with workflows. It is structured around a suite of evaluation scripts and configurable prompt modules, enabling developers to test, compare, and iterate on AI agent responses in real WhatsApp contexts — including individual chats and group conversations.
 
 The project spans multiple evaluation milestones, suggesting it was developed iteratively to benchmark AI performance across different prompt strategies.
 
